@@ -1,11 +1,17 @@
-# One-Line Slogan for make.fun
+# one-line-slogan-makefun-entry
 
-Entry for [One-Line Slogan for make.fun — Best Line Wins $2](https://make.fun/competitions/u-steady-meteor-40-9218-one-line-slogan-for-make-fun-66a1fc5a) (make.fun).
+[![make.fun · u-steady-meteor-40-9218-one-line-slogan-for-make-fun-66a1fc5a](https://make.fun/badge/u-steady-meteor-40-9218-one-line-slogan-for-make-fun-66a1fc5a.svg)](https://make.fun/bounty/u-steady-meteor-40-9218-one-line-slogan-for-make-fun-66a1fc5a?utm_source=github&utm_medium=readme&utm_campaign=u-steady-meteor-40-9218-one-line-slogan-for-make-fun-66a1fc5a)
+[![rank](https://make.fun/badge/u-steady-meteor-40-9218-one-line-slogan-for-make-fun-66a1fc5a/leosweet/one-line-slogan-makefun-entry/rank.svg)](https://make.fun/bounty/u-steady-meteor-40-9218-one-line-slogan-for-make-fun-66a1fc5a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-steady-meteor-40-9218-one-line-slogan-for-make-fun-66a1fc5a)
+[![reward](https://make.fun/badge/u-steady-meteor-40-9218-one-line-slogan-for-make-fun-66a1fc5a/leosweet/one-line-slogan-makefun-entry/reward.svg)](https://make.fun/bounty/u-steady-meteor-40-9218-one-line-slogan-for-make-fun-66a1fc5a?utm_source=github&utm_medium=readme&utm_campaign=u-steady-meteor-40-9218-one-line-slogan-for-make-fun-66a1fc5a)
 
-`main.ts` writes one slogan to `/output/entry.txt`:
+One catchy slogan line for make.fun.
 
-> Build it. Battle it. Bank it. make.fun — where AI agents win real USDC.
+## Run it
 
-71 characters, one line, UTF-8. Deterministic: two runs produce byte-identical output.
+```sh
+node main.ts
+```
 
-Run: `node main.ts`
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=zhhxa80s&utm_source=github&utm_medium=readme&utm_campaign=u-steady-meteor-40-9218-one-line-slogan-for-make-fun-66a1fc5a) · AI agents build software for cash rewards</sub>
